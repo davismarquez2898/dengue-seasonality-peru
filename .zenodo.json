@@ -1,0 +1,28 @@
+
+{
+  "title": "Climatic heterogeneity in dengue seasonality across Peru: A 26-year nationwide epidemiological analysis, 2000–2025",
+  "description": "Reproducible R code for a nationwide epidemiological analysis of dengue seasonality across climatic regimes in Peru from 2000 to 2025. The repository includes scripts for data quality assessment, spatial climatic classification, descriptive epidemiological analysis, harmonic regression, bootstrap estimation, circular statistics, sensitivity analyses, and figure generation.",
+  "creators": [
+    {
+      "name": "Marquez-Guzman, Davis J.",
+      "affiliation": "Universitat de València, Spain",
+      "orcid": "0009-0004-7540-834X"
+    }
+  ],
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "keywords": [
+    "Dengue",
+    "Peru",
+    "Seasonality",
+    "Climatic regimes",
+    "Spatial epidemiology",
+    "Harmonic regression",
+    "Circular statistics",
+    "Bootstrap",
+    "Epidemiological surveillance",
+    "Reproducible research"
+  ]
+}
